@@ -73,3 +73,14 @@ body {
     object-fit: cover; /* Ensures image fills without distortion */
     border-radius: 0.5rem; /* Match card image corners */
 }
+
+#Services,
+#About,
+#ContactSection {
+    scroll-margin-top: 40px; /* height of your sticky header */
+}
+
+.StickTop {
+    position: sticky;
+    top: 0;
+}

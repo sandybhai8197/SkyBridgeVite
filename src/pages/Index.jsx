@@ -9,15 +9,22 @@ import Services from '../components/App/Services'
 
 export default function Index() {
   return (
-    <>
-      <Routes>
-        {/* Add your real routes here */}
-        <Route path="/" element={<Home />} />  {/* ✅ example */}
-        <Route path="/ContactUs" element={<ContactSection></ContactSection>} />
-        <Route path="/About" element={<About></About>} />
-        <Route path="/Services" element={<Services></Services>} />
-        <Route path="*" element={<NotFound />} />  {/* ✅ NotFound page */}
-      </Routes>
+      <>
+          <section id="Home">
+              <Home />
+          </section>
+          
+          
+          <section id="Services">
+              <Services></Services>
+          </section>
+          <section id="About">
+              <About></About>
+          </section>
+          <section id="ContactSection">
+              <ContactSection></ContactSection>
+          </section>
+      
     </>
   )
 }

@@ -6,13 +6,13 @@ export const Header = () => {
 
     const navItems = [
         { name: "Home", href: "/" },
-        { name: "Services", href: "/Services" },
-        { name: "About", href: "/About" },
-        { name: "Contact", href: "/ContactUs" },
+        { name: "Services", href: "#Services" },
+        { name: "About", href: "#About" },
+        { name: "Contact", href: "#ContactSection" },
     ];
 
     return (
-        <header className="fixed top-0 start-0 end-0 z-3 bg-white bg-opacity-95 backdrop-blur-sm border-bottom border-gray-200 w-100">
+        <header className="fixed top-0 start-0 end-0 z-3 bg-white bg-opacity-95 backdrop-blur-sm border-bottom border-gray-200 w-100 StickTop">
             <div className="container px-4 px-sm-6 px-lg-8">
                 <div className="d-flex align-items-center justify-content-between" style={{ height: "4rem" }}>
 
