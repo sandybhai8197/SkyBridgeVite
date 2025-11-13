@@ -1,0 +1,75 @@
+/* src/index.css */
+body {
+  background-color: #f8f9fa; /* Light gray background for the entire page */
+}
+
+/* Overall container for the "card" look */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center; /* Vertically center the card */
+}
+
+.main-card {
+  width: 90%;
+  max-width: 1200px; /* Adjust max-width as needed */
+}
+
+/* Custom Gold Color */
+.btn-custom-gold {
+  background-color: #d4ac5e; /* Custom gold color from the image */
+  border-color: #d4ac5e;
+  color: white;
+}
+.btn-custom-gold:hover {
+  background-color: #c09a4d; /* Darker gold on hover */
+  border-color: #c09a4d;
+  color: white;
+}
+
+.icon-gold {
+    color: #d4ac5e; /* For checkmark icons */
+}
+
+/* Text Gradient for 'Ex' in GlobalEx */
+.text-gradient {
+    background: linear-gradient(to right, #d4ac5e, #c09a4d); /* Gold gradient */
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text; /* Standard property */
+    color: #d4ac5e; /* Fallback for browsers that don't support text-fill-color */
+}
+
+/* Hero Section Background Image and Overlay */
+.hero-background {
+  background: url('../../assets/hero-export.jpg') no-repeat center center/cover;
+  position: relative; 
+  color: white;
+  text-align: center;
+  padding: 100px 0; /* Adjust padding as needed */
+  min-height: 400px;
+  display: flex; /* For vertical centering of content */
+  align-items: center; /* For vertical centering of content */
+  justify-content: center; /* For horizontal centering of content */
+}
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4); /* Dark overlay */
+  z-index: 1;
+}
+.hero-background .container {
+  position: relative; /* Ensure content is above the overlay */
+  z-index: 2;
+}
+
+/* Product Card Images - ensure consistent height */
+.product-card-img {
+    height: 150px; /* Fixed height for consistency */
+    object-fit: cover; /* Ensures image fills without distortion */
+    border-radius: 0.5rem; /* Match card image corners */
+}
